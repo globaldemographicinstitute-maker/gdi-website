@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Global Demographic Institute</title>
+    <meta
+      name="description"
+      content="The Global Demographic Institute helps decision-makers navigate the world’s greatest demographic transformation. Launching 1 January 2027."
+    />
+    <meta name="theme-color" content="#0D0D0D" />
+    <link rel="icon" href="/assets/gdi-logo-vertical.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo-link" href="/" aria-label="Global Demographic Institute — home">
+        <img
+          src="/assets/gdi-logo-vertical.svg"
+          alt="Global Demographic Institute"
+          width="220"
+          height="52"
+        />
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/about">About</a>
+        <a href="mailto:info@globaldemographicinstitute.com">Get in touch</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-title">
+            You have probably<br />
+            heard that the<br />
+            world is<br />
+            <span class="accent">overpopulated.</span>
+          </h1>
+          <p class="hero-lede">
+            It’s one of the most widely held ideas of our time. And yet, it
+            describes a world that no longer exists. Today, the data points in
+            the opposite direction.
+          </p>
+        </div>
+
+        <div class="hero-chart" id="population-chart" aria-hidden="false"></div>
+      </section>
+
+      <p class="source-note">
+        Historical: HYDE / Our World in Data. Dashed to 2100: UN World Population
+        Prospects 2024, low variant. Dotted after 2100: GDI illustration, fertility
+        held at the low-variant level (about −1.6% a year). Time scale changes at
+        1500. Concept after Spears &amp; Geruso, After the Spike (2025).
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <a href="mailto:info@globaldemographicinstitute.com"
+        >info@globaldemographicinstitute.com</a
+      >
+      <span class="footer-meta">Global Demographic Institute · 2026</span>
+    </footer>
+
+    <script src="/js/population-chart.js" defer></script>
+  </body>
+</html>
