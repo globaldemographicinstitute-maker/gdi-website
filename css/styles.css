@@ -161,6 +161,39 @@ main {
   color: var(--yellow);
 }
 
+.waitlist-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.75rem;
+  padding: 0.85rem 1.35rem;
+  background: var(--yellow);
+  color: #0d0d0d;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.waitlist-btn:hover {
+  background: #fff7a8;
+  color: #0d0d0d;
+  transform: translateY(-1px);
+}
+
+.waitlist-note {
+  margin: 0.75rem 0 0;
+  max-width: 22rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--olive);
+}
+
 .hero-title {
   margin: 0 0 1.75rem;
   font-size: clamp(2.15rem, 4.6vw, 3.65rem);
