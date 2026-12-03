@@ -135,8 +135,30 @@ main {
 
 .hero-copy {
   padding-top: clamp(0.5rem, 2vh, 1.5rem);
-  max-width: 28rem;
+  max-width: 30rem;
   animation: fade-up 0.7s ease both;
+}
+
+.hero-small {
+  margin: 0 0 1.15rem;
+  font-size: clamp(0.9rem, 1.2vw, 1.02rem);
+  line-height: 1.65;
+  color: var(--cream);
+  max-width: 28rem;
+}
+
+.hero-punch {
+  margin: 1.5rem 0 0;
+  font-size: clamp(2rem, 4.2vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  color: var(--cream);
+  max-width: 12ch;
+}
+
+.hero-punch .accent {
+  color: var(--yellow);
 }
 
 .hero-title {
@@ -192,6 +214,39 @@ main {
   margin: 0 auto;
   padding: clamp(2.5rem, 8vh, 5rem) var(--pad-x) 4rem;
   animation: fade-up 0.65s ease both;
+}
+
+.about-page--prose {
+  max-width: min(40rem, 100%);
+  margin-inline: auto;
+  text-align: left;
+  padding-block: clamp(3rem, 9vh, 5.5rem);
+}
+
+.about-page--prose h1 {
+  margin: 0 0 2rem;
+  font-size: clamp(2.4rem, 5vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--cream);
+  text-align: center;
+}
+
+.about-page--prose .about-kicker {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.about-page--prose p {
+  margin: 0 0 1.4rem;
+  font-size: clamp(1.02rem, 1.35vw, 1.12rem);
+  line-height: 1.75;
+  color: var(--cream);
+}
+
+.about-page--prose p:last-child {
+  margin-bottom: 0;
 }
 
 .about-page--manifesto {
@@ -273,6 +328,10 @@ main {
   }
 
   .about-punch {
+    max-width: none;
+  }
+
+  .hero-punch {
     max-width: none;
   }
 }
